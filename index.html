@@ -1,10 +1,3 @@
-That error happens because the CSV export from Step 2 had an unquoted comma in `"Yes, I agree"`, which caused spreadsheet software or browsers to split it into two columns and shift all the subsequent data columns over.
-
-To fix this permanently and make your dashboard **bulletproof** against shifted columns or missing quotes, I have updated the JavaScript below with a **smart parser**. Instead of blindly trusting fixed column positions, it automatically scans each row to find valid numbers for screen time and sleep hours.
-
-Here is the complete, corrected `index.html` file. Replace your entire file with this code:
-
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -677,5 +670,3 @@ Here is the complete, corrected `index.html` file. Replace your entire file with
   </script>
 </body>
 </html>
-
-```
